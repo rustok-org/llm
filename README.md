@@ -1,5 +1,7 @@
 # rustok-llm
 
+> 🅿️ **PARKED (2026-07-02).** Стаб, стек TBD. Живой статус — `core/.claude/PLAN-OF-RECORD.md`. (Видимость репо — вопрос Капитану.)
+
 LLM agent brain for Rustok.
 
 ## Responsibility
